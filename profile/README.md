@@ -6,6 +6,8 @@ Everything here started as something we needed at home. A TV without ads. A remi
 
 It works for us, so it's yours too. Free.
 
+AI writes the code. One person writes the briefs, shapes every screen and tests it in daily life: [how it is made](https://unfunded.ai/about/).
+
 How to use each one: **[unfunded.ai](https://unfunded.ai)**
 
 | App | What it does | Runs on | Code |
@@ -22,9 +24,5 @@ How to use each one: **[unfunded.ai](https://unfunded.ai)**
 | **[Squared](https://unfunded.ai/squared/)** | Crooked photo of your painting? Squared straightens it by itself. | Phone, tablet or computer · Works offline | [squared](https://github.com/unfunded-ai/squared) |
 | **[Museum.Studio](https://unfunded.ai/museum-studio/)** | The back office for the working artist. Your website, collectors, sales and paperwork, in one place. | Your own web hosting | [museum&#8209;studio](https://github.com/unfunded-ai/museum-studio) |
 | **[In Case](https://unfunded.ai/in-case/)** | If something happens to you, everything your family needs is here. | Any phone, tablet or computer | [in&#8209;case](https://github.com/unfunded-ai/in-case) |
-
-<!-- Hidden for now, back when it is ready:
-| **[Tidy](https://unfunded.ai/tidy/)** (coming soon) | Tidies the home screen of your iPhone in seconds, from your computer. | Windows computer · iPhone | Soon |
--->
 
 [unfunded.ai](https://unfunded.ai) · [Journal](https://unfunded.ai/journal/) · [License](https://unfunded.ai/license/) · [Contact](https://unfunded.ai/contact/)
